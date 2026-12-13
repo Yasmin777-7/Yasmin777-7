@@ -1,20 +1,21 @@
-<div align="center">🌸 YASMIN
+<div align="center">🌷 YASMIN HAMMUŞ
 
 SOFTWARE ENGINEERING STUDENT
 
-Building • Learning • Growing
+Learning • Building • Improving
 
-<img src="https://img.shields.io/badge/PROFILE-8B1E4D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OPEN_TO_LEARNING-C76B85?style=for-the-badge" />""GitHub" (https://img.shields.io/badge/GitHub-8B1E4D?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Yasmin777-7)
+""LinkedIn" (https://img.shields.io/badge/LINKEDIN-Connect-8B1E4D?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/yasminhammuş/)
+
+""GitHub" (https://img.shields.io/badge/GITHUB-Yasmin777--7-C76B85?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Yasmin777-7)
 
 </div>---
 
-🌷 ABOUT ME
+🌸 ABOUT ME
 
 - 🎓 Software Engineering Student
 - 💻 Interested in Software Development
-- 🚀 Building programming projects
-- 🌱 Learning and improving every day
+- 🌱 Always learning new technologies
+- 🚀 Building projects and improving my coding skills
 - 🎯 Working towards becoming a professional Software Engineer.
 
 ---
@@ -40,20 +41,20 @@ Building • Learning • Growing
 
 📂 MY PROJECTS
 
-Currently building and improving my programming portfolio.
+Explore my repositories and programming projects.
 
-""GitHub Repositories" (https://img.shields.io/badge/Explore_My_Repositories-8B1E4D?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Yasmin777-7?tab=repositories)
+<div align="center">""My Projects" (https://img.shields.io/badge/EXPLORE_MY_PROJECTS-8B1E4D?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Yasmin777-7?tab=repositories)
 
----
+</div>---
 
 📊 GITHUB STATISTICS
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Yasmin777-7&show_icons=true&theme=radical&hide_border=true" width="95%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmin777-7&layout=compact&theme=radical&hide_border=true" width="95%" /></div>---
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Yasmin777-7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6A0B4&icon_color=C76B85&text_color=F5DCE5&border_color=8B1E4D" width="95%" /><br/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmin777-7&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6A0B4&text_color=F5DCE5&border_color=8B1E4D" width="95%" /></div>---
 
 <div align="center">🌺 KEEP LEARNING. KEEP BUILDING.
 
-Thanks for visiting my profile!
+Small steps every day lead to big achievements.
 
-💗
+THANK YOU FOR VISITING MY PROFILE! 💗
 
 </div>
