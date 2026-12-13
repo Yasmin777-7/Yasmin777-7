@@ -28,6 +28,36 @@
 
 ---
 
+<div align="center">
+
+# 🌷 YASMIN HAMMUŞ
+
+### SOFTWARE ENGINEERING STUDENT
+
+**Learning • Building • Improving**
+
+<a href="https://www.linkedin.com/in/yasminhammuş/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-8B1E4D?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Yasmin777-7">
+  <img src="https://img.shields.io/badge/GitHub-Profile-C76B85?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🌸 ABOUT ME
+
+- 🎓 Software Engineering Student
+- 💻 Interested in Software Development
+- 🌱 Always learning new technologies
+- 🚀 Building projects and improving my skills
+- 🎯 Working towards becoming a professional Software Engineer.
+
+---
+
 ## 💻 PROGRAMMING LANGUAGES
 
 <p align="left">
