@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌷 YASMIN HAMMUŞ
+# 🎀 YASMIN HAMMUŞ
 
 ### SOFTWARE ENGINEERING STUDENT
 
@@ -77,7 +77,7 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmin777-7&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6A0B4&text_color=F5DCE5"/>
 </p>
 
-<h3 align="center">🌷 KEEP LEARNING • KEEP BUILDING</h3>
+<h3 align="center">🎀 KEEP LEARNING • KEEP BUILDING</h3>
 
 <p align="center">Small steps every day lead to big achievements.</p>
 
