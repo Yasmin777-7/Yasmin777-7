@@ -49,23 +49,6 @@
 <img src="https://img.shields.io/badge/Visual_Studio-C76B85?style=for-the-badge&logo=visualstudio&logoColor=white"/>
 </p>
 
----
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<p align="center">
-<a href="https://github.com/Yasmin777-7/Bootstrap-learning">
-<img src="https://img.shields.io/badge/Bootstrap--Learning-8B1E4D?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</a>
-<a href="https://github.com/Yasmin777-7/Rock-Paper-Scissors">
-<img src="https://img.shields.io/badge/Rock--Paper--Scissors-C76B85?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://github.com/Yasmin777-7/Math-Game">
-<img src="https://img.shields.io/badge/Math--Game-8B1E4D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
 
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
