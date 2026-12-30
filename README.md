@@ -57,11 +57,11 @@
 <h2 align="center">GITHUB STATISTICS</h2>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Yasmin777-7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6A0B4&icon_color=E6A0B4&text_color=F5DCE5"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Yasmin777-7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6A0B4&icon_color=E6A0B4&text_color=F5DCE5"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmin777-7&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6A0B4&text_color=F5DCE5"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yasmin777-7&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6A0B4&text_color=F5DCE5"/>
 </p>
 
 ---
