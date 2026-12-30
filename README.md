@@ -69,7 +69,7 @@
 <h3 align="center">KEEP LEARNING • KEEP BUILDING</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=3000&pause=1000&color=E6A0B4&center=true&vCenter=true&width=700&lines=Small+steps+every+day+lead+to+big+achievements." />
+  <img src="https://readme-typing-svg.demolab.com/api?font=Georgia&size=16&duration=999999999&pause=999999999&color=E6A0B4&center=true&vCenter=true&width=700&lines=Small+steps+every+day+lead+to+big+achievements.&repeat=false" />
 </p>
 
 <p align="center">
