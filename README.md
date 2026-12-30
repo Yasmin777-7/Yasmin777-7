@@ -69,9 +69,7 @@
 <h3 align="center">KEEP LEARNING • KEEP BUILDING</h3>
 
 <p align="center">
-  <span style="color:#E6A0B4;">
-    Small steps every day lead to big achievements.
-  </span>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=3000&pause=1000&color=E6A0B4&center=true&vCenter=true&width=700&lines=Small+steps+every+day+lead+to+big+achievements." />
 </p>
 
 <p align="center">
