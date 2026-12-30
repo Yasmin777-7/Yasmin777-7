@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 # YASMIN HAMMUŞ
@@ -75,4 +75,4 @@ Small steps every day lead to big achievements.
 <p align="center">
 THANK YOU FOR VISITING MY PROFILE
 </p>
-```
+
